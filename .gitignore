@@ -1,0 +1,10 @@
+# downloads and renders: big, and not yours to share
+ads/
+*.mp4
+*.webm
+*.vtt
+*.info.json
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
